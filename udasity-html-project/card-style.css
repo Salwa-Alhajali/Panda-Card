@@ -1,0 +1,43 @@
+
+body{
+    width: 440px;
+}
+
+.zero{
+border:.9px solid rgba(128, 128, 128, 0.83);
+padding: 10px;
+margin: 10px;
+border-radius:0px 44px ;
+
+}
+.zero:hover{
+box-shadow:10px 10px 10px 0px #ddd; 
+
+}
+h1:hover{
+font-size: 34px;
+text-shadow: 1px 1px 1px rgba(82, 85, 81, 0.578);
+}
+img{
+    border-radius:0px  44px 44px;
+   border:.2px solid black;
+    width:300px;
+    height: 200px;
+
+}
+img:hover{
+     box-shadow:10px 10px 7px 0px #ddd; 
+    
+}
+.one{
+    box-shadow:10px 10px 10px 0px #ddd; 
+ padding: 10px;
+ width: 460px;
+ border: .9px solid rgba(128, 128, 128, 0.822);
+
+}
+ul{
+    padding-left: 0%;
+
+
+}
